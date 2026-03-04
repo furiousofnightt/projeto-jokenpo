@@ -101,7 +101,7 @@ projeto-jokenpo/
 
 1. Clone o repositório:
 ```bash
-git clone https://github.com/furiousofnightgames/projeto-jokenpo.git
+git clone https://github.com/furiousofnightt/projeto-jokenpo.git
 cd projeto-jokenpo
 ```
 
@@ -231,8 +231,8 @@ Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](LICENSE) para ma
 
 **FuriousOfNight**
 - 🎥 TikTok: [@furiousofnightgames](https://www.tiktok.com/@furiousofnightgames)
-- 🌟 GitHub: [@furiousofnightgames](https://github.com/furiousofnightgames)
-- 🎮 Projeto: [projeto-jokenpo](https://github.com/furiousofnightgames/projeto-jokenpo)
+- 🌟 GitHub: [@furiousofnightt](https://github.com/furiousofnightt)
+- 🎮 Projeto: [projeto-jokenpo](https://github.com/furiousofnightt/projeto-jokenpo)
 
 ## 🙏 Agradecimentos
 
